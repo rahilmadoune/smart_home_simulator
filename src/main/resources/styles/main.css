@@ -1,0 +1,64 @@
+/* Smart Home Simulator - Main Stylesheet */
+
+.root {
+    -fx-font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+}
+
+/* Scroll pane */
+.scroll-pane > .viewport {
+    -fx-background-color: transparent;
+}
+
+.scroll-pane .corner {
+    -fx-background-color: #ECEFF1;
+}
+
+/* Buttons */
+.button:hover {
+    -fx-opacity: 0.88;
+}
+
+.button:pressed {
+    -fx-scale-x: 0.97;
+    -fx-scale-y: 0.97;
+}
+
+/* Toggle buttons */
+.toggle-button:selected {
+    -fx-opacity: 1.0;
+}
+
+/* Combo box */
+.combo-box .list-cell {
+    -fx-background-color: #37474F;
+    -fx-text-fill: white;
+}
+
+.combo-box-popup .list-view {
+    -fx-background-color: #37474F;
+    -fx-border-color: #546E7A;
+}
+
+.combo-box-popup .list-view .list-cell:hover {
+    -fx-background-color: #455A64;
+}
+
+/* Spinner */
+.spinner .increment-arrow-button,
+.spinner .decrement-arrow-button {
+    -fx-background-color: #283593;
+}
+
+.spinner .text-field {
+    -fx-background-color: #1A237E;
+    -fx-text-fill: white;
+}
+
+/* Tooltip */
+.tooltip {
+    -fx-background-color: #212121;
+    -fx-text-fill: white;
+    -fx-font-size: 12;
+    -fx-background-radius: 6;
+    -fx-padding: 6 10 6 10;
+}
